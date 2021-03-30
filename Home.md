@@ -3,3 +3,4 @@ Welcome to the NetflixClone wiki!
 
 
 # Netflix Clone Design Documents
+* [MVP List](https://github.com/grmreyes/NetflixClone/wiki/MVP-List)
