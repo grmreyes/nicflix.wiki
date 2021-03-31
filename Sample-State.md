@@ -49,32 +49,6 @@
             name: "Comedy", 
         }
       },
-    actors: {
-        12: {
-            id: 12,
-            firstName: "Heath", 
-            lastName: "Ledger", 
-          },
-        25: {
-            id: 25,
-            firstName: "Christian", 
-            lastName: "Bale", 
-        }
-      },
-    castings: {
-      7: {
-          id: 7,
-          movieId: 13, 
-          actorId: 12,
-          ord: 2,
-        },
-      15: {
-          id: 15,
-          movieId: 13, 
-          actorId: 25,
-          ord: 1,
-        },
-    },
     labels: {
       4: {
           id: 4,
