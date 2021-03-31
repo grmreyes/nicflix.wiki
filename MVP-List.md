@@ -11,7 +11,7 @@
 * Videos are organized by Genre in main page
 * Genres can be clicked to display videos in that genre.
 ### 5. Search (04/14/2021, 2 days)
-* Users can search by Genre, Movie Title, or Actors
+* Users can search by Genre or Movie Title
 ### 6. My List (04/15/2021, 1 day)
 * Logged-in users can add movies to their My List
 ### 7. Production README (04/16/2021, 0.5 days)
