@@ -1,5 +1,7 @@
 ```javascript
 
+
+
 {
   entities: {
     users: {
@@ -39,11 +41,11 @@
     },
     genres: {
         1: {
-            id: 5,
+            id: 1,
             name: "Action", 
           },
         2: {
-             id: 13,
+             id: 2,
             name: "Comedy", 
         }
       },
@@ -59,6 +61,45 @@
             lastName: "Bale", 
         }
       },
+    castings: {
+      7: {
+          id: 7,
+          movieId: 13, 
+          actorId: 12,
+          ord: 2,
+        },
+      15: {
+          id: 15,
+          movieId: 13, 
+          actorId: 25,
+          ord: 1,
+        },
+    },
+    labels: {
+      4: {
+          id: 4,
+          movieId: 5, 
+          genreId: 1, 
+        },
+      5: {
+          id: 5,
+          movieId: 5, 
+          genreId: 2, 
+      }
+    },
+    lists: {
+      35: {
+          id: 35,
+          movieId: 5, 
+          userId: 1, 
+        },
+      36: {
+          id: 36,
+          movieId: 13, 
+          userId: 1, 
+      }
+    },
+
   },
   ui: {
     loading: true/false,
@@ -69,4 +110,5 @@
   },
   session: { currentUserId: 2 }
 }
+
 ```
