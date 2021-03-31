@@ -25,18 +25,6 @@
 
 * index on `title`
 
-## `actors`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `first_name` | string    | not null, indexed     |
-| `last_name`  | text      | not null, indexed     |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-
-* index on `first_name`
-* index on `last_name`
-
 ## `genres`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
@@ -46,21 +34,6 @@
 | `updated_at` | datetime  | not null              |
 
 * index on `name, unique: true`
-
-## `castings`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `movie_id`   | string    | not null, indexed     |
-| `actor_id`   | string    | not null, indexed     |
-| `ord`        | integer   | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-
-* index on `movie_id`
-* index on `actor_id`
-* `actor_id` references `actors`
-* `movie_id` references `movies`
 
 ## `labels`
 | column name  | data type | details               |
@@ -90,20 +63,7 @@
 * `user_id` references `users`
 * `movie_id` references `movies`
 
-## `comments`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `movie_id`   | string    | not null, indexed     |
-| `user_id`    | string    | not null, indexed     |
-| `body`       | text      | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
 
-* index on `movie_id`
-* index on `user_id`
-* `user_id` references `users`
-* `movie_id` references `movies`
 
 
 
