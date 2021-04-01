@@ -1,1 +1,16 @@
-test
+* `/`
+    * `Splash`
+* `/login`
+    * `SessionForm`
+* `/signup`
+    * `SessionForm`
+* `/movies`
+    * `MoviesIndex`
+* `/movies/:movieId`
+    * `VideoPlayer`
+* `/genres.:genreId`
+    * `GenresIndex`
+* `/search`
+    * `SearchResults`
+* `/user/:userId/list`
+    * `UserList`
