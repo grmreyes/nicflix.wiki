@@ -6,3 +6,4 @@ Welcome to the NetflixClone wiki!
 * [MVP List](https://github.com/grmreyes/NetflixClone/wiki/MVP-List)
 * [Schema](https://github.com/grmreyes/NetflixClone/wiki/Schema)
 * [Sample State](https://github.com/grmreyes/NetflixClone/wiki/Sample-State)
+* [Frontend Routes](https://github.com/grmreyes/NetflixClone/wiki/Frontend-Routes)
