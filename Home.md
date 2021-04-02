@@ -7,3 +7,4 @@ Welcome to the NetflixClone wiki!
 * [Schema](https://github.com/grmreyes/NetflixClone/wiki/Schema)
 * [Sample State](https://github.com/grmreyes/NetflixClone/wiki/Sample-State)
 * [Frontend Routes](https://github.com/grmreyes/NetflixClone/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/grmreyes/NetflixClone/wiki/Backend-Routes)
